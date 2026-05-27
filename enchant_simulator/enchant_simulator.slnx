@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="enchant_simulator.vcxproj" Id="e7ad65f9-3e2e-410c-ad3e-4be812476a9b" />
+</Solution>

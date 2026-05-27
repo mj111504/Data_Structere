@@ -1,0 +1,11 @@
+﻿  enchant_simulator.c
+C:\Users\mj111\Desktop\Program_Files\자료구조\enchant_simulator\enchant_simulator.c(385,12): warning C4566: 유니버설 문자 이름 '\u2717'(으)로 표현되는 문자는 현재 코드 페이지(949)에서 표현할 수 없습니다.
+C:\Users\mj111\Desktop\Program_Files\자료구조\enchant_simulator\enchant_simulator.c(393,12): warning C4566: 유니버설 문자 이름 '\u2620'(으)로 표현되는 문자는 현재 코드 페이지(949)에서 표현할 수 없습니다.
+C:\Users\mj111\Desktop\Program_Files\자료구조\enchant_simulator\enchant_simulator.c(399,12): warning C4566: 유니버설 문자 이름 '\u2620'(으)로 표현되는 문자는 현재 코드 페이지(949)에서 표현할 수 없습니다.
+C:\Users\mj111\Desktop\Program_Files\자료구조\enchant_simulator\enchant_simulator.c(405,12): warning C4566: 유니버설 문자 이름 '\u2714'(으)로 표현되는 문자는 현재 코드 페이지(949)에서 표현할 수 없습니다.
+C:\Users\mj111\Desktop\Program_Files\자료구조\enchant_simulator\enchant_simulator.c(411,12): warning C4566: 유니버설 문자 이름 '\u2726'(으)로 표현되는 문자는 현재 코드 페이지(949)에서 표현할 수 없습니다.
+C:\Users\mj111\Desktop\Program_Files\자료구조\enchant_simulator\enchant_simulator.c(454,16): warning C4566: 유니버설 문자 이름 '\u2014'(으)로 표현되는 문자는 현재 코드 페이지(949)에서 표현할 수 없습니다.
+C:\Users\mj111\Desktop\Program_Files\자료구조\enchant_simulator\enchant_simulator.c(583,32): warning C4566: 유니버설 문자 이름 '\u2014'(으)로 표현되는 문자는 현재 코드 페이지(949)에서 표현할 수 없습니다.
+C:\Users\mj111\Desktop\Program_Files\자료구조\enchant_simulator\enchant_simulator.c(606,32): warning C4566: 유니버설 문자 이름 '\u2014'(으)로 표현되는 문자는 현재 코드 페이지(949)에서 표현할 수 없습니다.
+C:\Users\mj111\Desktop\Program_Files\자료구조\enchant_simulator\enchant_simulator.c(619,32): warning C4566: 유니버설 문자 이름 '\u2014'(으)로 표현되는 문자는 현재 코드 페이지(949)에서 표현할 수 없습니다.
+  enchant_simulator.vcxproj -> C:\Users\mj111\Desktop\Program_Files\자료구조\enchant_simulator\x64\Debug\enchant_simulator.exe

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mj111\\Desktop\\Program_Files\\\uC790\uB8CC\uAD6C\uC870\\enchant_simulator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7AD65F9-3E2E-410C-AD3E-4BE812476A9B}|enchant_simulator.vcxproj|C:\\Users\\mj111\\Desktop\\Program_Files\\\uC790\uB8CC\uAD6C\uC870\\enchant_simulator\\enchant_simulator.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E7AD65F9-3E2E-410C-AD3E-4BE812476A9B}|enchant_simulator.vcxproj|solutionrelative:enchant_simulator.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "enchant_simulator.c",
+              "DocumentMoniker": "C:\\Users\\mj111\\Desktop\\Program_Files\\\uC790\uB8CC\uAD6C\uC870\\enchant_simulator\\enchant_simulator.c",
+              "RelativeDocumentMoniker": "enchant_simulator.c",
+              "ToolTip": "C:\\Users\\mj111\\Desktop\\Program_Files\\\uC790\uB8CC\uAD6C\uC870\\enchant_simulator\\enchant_simulator.c",
+              "RelativeToolTip": "enchant_simulator.c",
+              "ViewState": "AgIAAEUCAAAAAAAAAAAAAMkCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-05-17T06:52:24.837Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
