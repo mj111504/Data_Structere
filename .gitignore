@@ -53,3 +53,5 @@ dkms.conf
 
 # debug information files
 *.dwo
+/자료구조 실습/.vs
+/자료구조 실습/자료구조
